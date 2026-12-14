@@ -1,0 +1,308 @@
+{
+  "metadata": {
+    "siteName": "innbit",
+    "tagline": "DSGVO-konforme Cloud-Plattform für Gerätemanagement und Praxisbetrieb in Zahnarzt- und Arztpraxen."
+  },
+  "nav": {
+    "home": "Home",
+    "disposal": "Entsorgung",
+    "pricing": "Preise",
+    "languageSwitcher": "Sprache"
+  },
+  "footer": {
+    "navAriaLabel": "Rechtliches",
+    "contactHeading": "Kontakt",
+    "socialHeading": "Folgen Sie uns",
+    "legalHeading": "Rechtliches",
+    "copyright": "© {year} innbit GmbH",
+    "social": {
+      "linkedin": "innbit auf LinkedIn",
+      "instagram": "innbit auf Instagram",
+      "youtube": "innbit auf YouTube"
+    },
+    "links": {
+      "imprint": "Impressum",
+      "terms": "AGB",
+      "privacy": "Datenschutz",
+      "cookies": "Cookies"
+    }
+  },
+  "disposal": {
+    "title": "Entsorgung & Entsorgungsbestätigung",
+    "labelProvider": "Versandlabel",
+    "document": "Begleitdokument",
+    "stepsTitle": "So funktioniert's",
+    "notAvailableTitle": "Noch nicht verfügbar",
+    "confirmationNote": "Nach Abschluss der Verarbeitung stellt innbit eine Entsorgungsbestätigung für Ihre Unterlagen aus."
+  },
+  "home": {
+    "heroA": {
+      "eyebrow": "innbit",
+      "title": "Geräte, Compliance und Praxisbetrieb an einem Ort.",
+      "subtitle": "Die DSGVO-konforme Cloud-Plattform für Zahnarzt- und Arztpraxen - Gerätemanagement, Entsorgungsdokumentation und Betrieb in einer Anwendung.",
+      "cta": "Jetzt registrieren"
+    },
+    "heroB": {
+      "eyebrow": "innbit",
+      "title": "Geräte, Compliance und Praxisbetrieb an einem Ort.",
+      "subtitle": "Die DSGVO-konforme Plattform für Geräte, Entsorgung und den täglichen Praxisbetrieb.",
+      "primaryCta": "Kostenlos testen"
+    }
+  },
+  "common": {
+    "skipToContent": "Zum Inhalt springen",
+    "readMore": "Mehr erfahren",
+    "download": "Herunterladen",
+    "noResults": "Keine Ergebnisse gefunden."
+  },
+  "sections": {
+    "valueProps": {
+      "heading": "Alles, was Ihre Praxis braucht, an einem Ort",
+      "subheading": "innbit bringt Gerätemanagement, Compliance und den täglichen Praxisbetrieb in einer DSGVO-konformen Plattform zusammen.",
+      "items": {
+        "equipment": {
+          "title": "Gerätemanagement",
+          "description": "Behalten Sie ein vollständiges, stets aktuelles Inventar aller Geräte Ihrer Praxis - inklusive Wartungshistorie und Erinnerungen."
+        },
+        "compliance": {
+          "title": "Compliance- & Entsorgungsdokumentation",
+          "description": "Erstellen und archivieren Sie Entsorgungsbestätigungen und weitere Compliance-Dokumente automatisch - jederzeit prüfungsbereit."
+        },
+        "multiPractice": {
+          "title": "Mehrere Praxen & Nutzer",
+          "description": "Verwalten Sie mehrere Standorte und Teammitglieder über ein Konto, mit passenden Rechten für jede Rolle."
+        },
+        "cloud": {
+          "title": "DSGVO-konforme Cloud-Plattform",
+          "description": "Ihre Daten werden sicher in der EU gehostet und DSGVO-konform verarbeitet - keine lokale Installation, keine zusätzliche IT-Last."
+        }
+      }
+    },
+    "appShowcase": {
+      "heading": "innbit in Aktion",
+      "subheading": "Ein kurzer Blick auf die echte Plattform: das Praxis-Dashboard, die Detailansicht eines Geräts und die vollständige Geräteliste.",
+      "prev": "Vorheriger Screenshot",
+      "next": "Nächster Screenshot",
+      "goTo": "Zu Screenshot {index} wechseln",
+      "slides": {
+        "dashboard": {
+          "alt": "innbit-Dashboard mit offenen, überfälligen und erledigten Aufgaben und Wartungen",
+          "caption": "Dashboard: offene, überfällige und erledigte Aufgaben und Wartungen auf einen Blick."
+        },
+        "deviceDetail": {
+          "alt": "innbit-Geräte-Detailansicht mit Wartungshistorie und Dokumenten",
+          "caption": "Gerätedetails: Wartungshistorie, Dokumente und Wartungen für ein einzelnes Gerät."
+        },
+        "deviceList": {
+          "alt": "innbit-Geräteliste mit allen Geräten einer Praxis",
+          "caption": "Geräteliste: alle Geräte der Praxis, immer aktuell."
+        }
+      }
+    },
+    "disposalExplainer": {
+      "heading": "Entsorgung, automatisch dokumentiert",
+      "body": "Zahnarzt- und Arztpraxen müssen regelmäßig Geräte und Abfälle entsorgen und nachweisen, dass dies ordnungsgemäß geschehen ist. innbit übernimmt das für Sie: Versandlabel direkt im Konto anfordern, Sendung abschicken - innbit stellt nach Abschluss der Verarbeitung eine Entsorgungsbestätigung für Ihre Unterlagen aus.",
+      "countryNote": "Der genaue Versanddienstleister und die Dokumente unterscheiden sich je nach Land leicht.",
+      "cta": "Zum vollständigen Entsorgungsprozess",
+      "miniSteps": {
+        "requestLabel": "Versandlabel direkt im innbit-Konto anfordern.",
+        "sendItem": "Gerät verpacken und mit dem Label versenden.",
+        "getConfirmation": "Entsorgungsbestätigung nach Abschluss der Verarbeitung erhalten."
+      }
+    }
+  },
+  "pricing": {
+    "heading": "Einfache, transparente Preise",
+    "subheading": "Wählen Sie den passenden Plan für Ihre Praxis - jederzeit upgrade- oder downgradebar. Alle Preise zzgl. MwSt.",
+    "perMonth": "/ Monat",
+    "excludingVat": "zzgl. MwSt.",
+    "usersLabel": "Nutzer",
+    "disposalOnlyBadge": "Nur Entsorgung",
+    "enterpriseNote": "Benötigen Sie mehr Nutzer oder eine individuelle Lösung? Enterprise- und individuelle Preise sind auf Anfrage erhältlich.",
+    "contactCta": "Kontakt aufnehmen",
+    "tiers": {
+      "lite": {
+        "name": "Lite",
+        "price": "Kostenlos",
+        "users": "1 Nutzer",
+        "description": "Starten Sie kostenlos mit den wichtigsten Funktionen für einen Nutzer.",
+        "cta": "Kostenlos testen"
+      },
+      "compact": {
+        "name": "Compact",
+        "price": "€49",
+        "users": "Bis zu 2 Nutzer",
+        "description": "Für kleine Praxen, die Gerätemanagement und Compliance für ein kleines Team benötigen.",
+        "cta": "Kostenlos testen"
+      },
+      "standard": {
+        "name": "Standard",
+        "price": "€69",
+        "users": "Bis zu 5 Nutzer",
+        "description": "Für wachsende Praxen, die mehr Raum für ihr Team brauchen.",
+        "cta": "Kostenlos testen"
+      },
+      "extended": {
+        "name": "Extended",
+        "price": "€99",
+        "users": "Bis zu 10 Nutzer",
+        "description": "Für größere Praxen mit einem größeren Team und mehr zu verwaltenden Geräten.",
+        "cta": "Kostenlos testen"
+      }
+    }
+  },
+  "legal": {
+    "imprint": {
+      "title": "Impressum",
+      "intro": "Angaben gemäß österreichischem E-Commerce-/Mediengesetz (§5 ECG / §25 MedienG).",
+      "sections": [
+        {
+          "heading": "Unternehmen",
+          "paragraphs": [
+            "innbit GmbH",
+            "Amraser Straße 85, 6020 Innsbruck, Österreich",
+            "T +43 512 205420444",
+            "office@innbit.io"
+          ]
+        },
+        {
+          "heading": "Firmenbuch & Geschäftsführung",
+          "paragraphs": [
+            "Firmenbuchnummer: FN 141902f, Landesgericht Innsbruck",
+            "Geschäftsführer: Lukas Pregenzer",
+            "UID: ATU39968308"
+          ]
+        },
+        {
+          "heading": "Bankverbindung",
+          "paragraphs": [
+            "Bank für Tirol und Vorarlberg",
+            "IBAN: AT95 1600 0001 0011 3503",
+            "BIC: BTVAAT22"
+          ]
+        }
+      ]
+    },
+    "terms": {
+      "title": "Nutzungsbedingungen",
+      "intro": "Die veröffentlichten Nutzungsbedingungen von innbit, übernommen von der Live-Seite innbit.io.",
+      "note": "Diese Bedingungen spiegeln noch innbits ursprüngliches Hardware-Liefergeschäft wider (Angebote, Eigentumsvorbehalt, Ersatzteilgarantie) statt der heutigen Abo-Software - hier wortgleich aus Gründen der Kontinuität übernommen und zur rechtlichen Prüfung sowie einer SaaS-spezifischen Überarbeitung vor einem echten Launch markiert.",
+      "sections": [
+        {
+          "heading": "Allgemeines",
+          "paragraphs": [
+            "innbit liefert ausschließlich auf Grundlage der vorliegenden Geschäftsbedingungen, sofern Vertragspartner keine schriftlich abweichende Vereinbarung getroffen haben."
+          ]
+        },
+        {
+          "heading": "Gültigkeit von Angeboten",
+          "paragraphs": [
+            "innbit ist für einen Monat ab dem Ausgabedatum an seine Angebote gebunden."
+          ]
+        },
+        {
+          "heading": "Preisgestaltung und Rabatte",
+          "paragraphs": [
+            "Alle angegebenen Preise verstehen sich zzgl. Mehrwertsteuer. Die Preise verstehen sich frachtfrei pro Lieferung, ab Werk Innsbruck (EXW, Ex Works gemäß Incoterms 2020), verpackt, unversichert und unverzollt. Der Mindestbestellwert beträgt € 150,00. Ausnahmen gelten für Lieferungen an Endkunden (Verbraucher) und Bestellungen auf Basis von Garantieleistungen. Es besteht kein Rückgaberecht für Bestellungen. Stimmt innbit im Einzelfall der Rückgabe von Waren zu, auf die kein Rechtsanspruch besteht, wird der Warenwert dem Käufer für Folgekäufe gutgeschrieben, abzüglich einer Bearbeitungsgebühr von 5 % des bezahlten Kaufpreises (mindestens € 10,00). Der Gutschriftwert verfällt nach zwei Jahren."
+          ]
+        },
+        {
+          "heading": "Zahlungsbedingungen",
+          "paragraphs": [
+            "Rechnungen sind gemäß den vereinbarten Bedingungen zu zahlen. innbit behält sich vor, nur gegen Vorauskasse oder per Nachnahme zu liefern. Bei Stornierung weniger als zwei Wochen vor dem bestätigten Versanddatum wird eine Gebühr von 20 % des Netto-Bestellwerts berechnet."
+          ]
+        },
+        {
+          "heading": "Eigentumsvorbehalt",
+          "paragraphs": [
+            "Alle gelieferten Produkte bleiben bis zur vollständigen Bezahlung Eigentum von innbit (Eigentumsvorbehalt). Ein Verkauf der Ware vor vollständiger Bezahlung ist nicht gestattet; findet dennoch ein Verkauf statt, tritt der Zahlungsanspruch des Kunden gegenüber seinem eigenen Kunden an die Stelle des gelieferten Produkts (verlängerter Eigentumsvorbehalt). Der Eigentumsvorbehalt besteht für alle gelieferten Waren fort, solange innbit eine offene Forderung hat, unabhängig davon, ob sie aus früheren oder späteren Lieferungen stammt."
+          ]
+        },
+        {
+          "heading": "Garantie und Gewährleistung",
+          "paragraphs": [
+            "innbit gewährt eine Garantie von 12 Monaten für bestimmte Produkte (die Garantiedauer ist produktabhängig gemäß der jeweils gültigen Preisliste). Die Garantie umfasst alle Materialfehler, die die Funktion des Geräts mehr als geringfügig beeinträchtigen. Ausgeschlossen sind Schäden durch unsachgemäße Handhabung und normalen Verschleiß sowie der Austausch von Batterien oder empfindlichen Teilen wie Glas, Kunststoff, Schläuchen, Filtern oder Membranen. Arbeits- und Reisezeiten sind nicht abgedeckt. Die Garantiezeit beginnt mit der Inbetriebnahme, sofern die Installation innbit gemeldet wurde; Installation und Installationsnachweis müssen innerhalb von 12 Monaten ab Verkaufsdatum abgeschlossen sein.",
+            "Garantieansprüche verfallen unter anderem, wenn:"
+          ],
+          "bullets": [
+            "das Gerät unsachgemäß installiert, bedient, gewartet oder transportiert wurde, oder für den Rückversand nicht die Original-innbit-Verpackung verwendet wurde,",
+            "Installation und Installationsnachweis nicht innerhalb von 6 Monaten abgeschlossen wurden,",
+            "der Installationsnachweis nicht an innbit übermittelt wurde,",
+            "nicht-originale innbit-Teile eingebaut oder verwendet wurden,",
+            "das Gerät von Personal installiert wurde, das weder von innbit geschult noch autorisiert ist (bei B2B-Kunden),",
+            "Reparaturen durch eine nicht autorisierte Werkstatt durchgeführt wurden,",
+            "Schäden durch unsachgemäße Handhabung oder nicht freigegebene Reinigungs-/Desinfektionsmittel entstanden sind oder gegen die Betriebsanleitung verstoßen wurde,",
+            "die vorgeschriebenen Wartungsintervalle (je nach Produkttyp 11-12 / 23-24 / 35-36 Monate) nicht eingehalten wurden,",
+            "Einträge im Gerätelogbuch zu Installation und vorgeschriebener Wartung durch innbit-geschulte Techniker fehlen (bei B2B-Kunden),",
+            "zumutbare Sofortmaßnahmen zur Schadensbegrenzung bei Auftreten eines Fehlers unterlassen wurden,",
+            "Geräte oder Komponenten ohne ordnungsgemäße Begleitpapiere, insbesondere ohne Fehlerbeschreibung oder Kaufbeleg, an innbit gesendet wurden,",
+            "keine Bildnachweise (Fotos, Video) des Geräts, seiner Installation und der Umgebungsbedingungen bereitgestellt wurden."
+          ]
+        },
+        {
+          "heading": "Abwicklung von Garantieansprüchen",
+          "paragraphs": [
+            "innbit kann vor Anerkennung eines Garantieanspruchs die dem Gerät beiliegende Dokumentation zur Prüfung der Wartungsintervalle verlangen. Im Fehlerfall ist das Gerät von einem autorisierten Techniker zu öffnen, der die betroffene Komponente entnimmt und gereinigt sowie ungeöffnet auf Kosten des Kunden an innbit sendet. innbit prüft, ob ein Garantiefall vorliegt, und repariert das Gerät oder Bauteil, sofern wirtschaftlich sinnvoll; dem Kunden werden die Reparaturkosten, nicht jedoch die von der Garantie abgedeckten Teile in Rechnung gestellt.",
+            "innbit verpflichtet sich, die Verfügbarkeit von Ersatzteilen für die betroffenen Produkte für drei Jahre nach Einstellung der Serienproduktion sicherzustellen."
+          ]
+        },
+        {
+          "heading": "Gerichtsstand und anwendbares Recht",
+          "paragraphs": [
+            "Als vereinbarter Gerichtsstand gilt ausschließlich das Landesgericht Innsbruck.",
+            "Die Abwicklung von Lieferungen und Leistungen erfolgt ausschließlich nach österreichischem Recht, das vereinbarungsgemäß auch für Lieferungen und Leistungen außerhalb Österreichs gilt."
+          ]
+        }
+      ]
+    },
+    "privacy": {
+      "title": "Datenschutz",
+      "intro": "Die Datenschutzseite der Live-Seite innbit.io ist derzeit unveröffentlicht (nur Titel, kein Inhalt). Die folgende Zusammenfassung dokumentiert die bereits andernorts auf der Seite festgehaltenen DSGVO-relevanten Fakten, als Übergangslösung bis eine vollständige Datenschutzerklärung veröffentlicht wird.",
+      "sections": [
+        {
+          "heading": "Verantwortlicher",
+          "paragraphs": ["innbit GmbH, Amraser Straße 85, 6020 Innsbruck, Österreich - office@innbit.io."]
+        },
+        {
+          "heading": "Hosting & Datenstandort",
+          "paragraphs": ["innbit ist DSGVO-konform aufgebaut: Alle Daten werden auf Servern innerhalb der Europäischen Union gehostet."]
+        },
+        {
+          "heading": "Zugriffskontrolle",
+          "paragraphs": [
+            "Der Zugriff auf Praxisdaten ist rollenbasiert - jede:r Nutzer:in sieht nur die Geräte, Aufgaben und Dokumente der eigenen Rolle.",
+            "Es werden keine Patientendaten verarbeitet; die Plattform verwaltet ausschließlich Geräte, Aufgaben und Compliance-Dokumente."
+          ]
+        },
+        {
+          "heading": "Auftragsverarbeitungsvertrag",
+          "paragraphs": ["Ein Auftragsverarbeitungsvertrag ist für Praxen auf Anfrage erhältlich."]
+        },
+        {
+          "heading": "Kontakt",
+          "paragraphs": ["Fragen zum Datenschutz können an office@innbit.io gerichtet werden."]
+        }
+      ]
+    },
+    "cookies": {
+      "title": "Cookies",
+      "intro": "innbit verwendet eine kleine Anzahl an Cookies, um die Seite zu betreiben und - nur mit Ihrer Zustimmung - um deren Nutzung zu verstehen.",
+      "sections": [
+        {
+          "heading": "Notwendige Cookies",
+          "paragraphs": ["Notwendige Cookies - Ihre Cookie-Zustimmung und Ihre Sprachpräferenz - sind immer aktiv; ohne sie funktioniert die Seite nicht."]
+        },
+        {
+          "heading": "Analyse-Cookies",
+          "paragraphs": ["Analyse-Cookies (über Google Tag Manager) werden erst nach Ihrer Zustimmung im untenstehenden Cookie-Banner geladen und können jederzeit widerrufen werden."]
+        },
+        {
+          "heading": "Keine Werbe-Cookies",
+          "paragraphs": ["innbit verwendet keine Werbe- oder seitenübergreifenden Tracking-Cookies."]
+        }
+      ],
+      "manageCta": "Cookie-Einstellungen verwalten",
+      "manageNote": "Öffnet das Cookie-Banner erneut, damit Sie Ihre Wahl jederzeit ändern können."
+    }
+  }
+}

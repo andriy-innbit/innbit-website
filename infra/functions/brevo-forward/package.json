@@ -1,0 +1,17 @@
+{
+  "name": "brevo-forward",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Cloud Function (2nd gen) that forwards website form submissions to Brevo's contacts API, run server-side so the Brevo API key never reaches the browser. See README.md for the request/response contract and stub-mode behaviour.",
+  "main": "index.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "functions-framework --target=brevoForward",
+    "test": "node test/local-invoke.js"
+  },
+  "dependencies": {
+    "@google-cloud/functions-framework": "^3.4.0"
+  }
+}

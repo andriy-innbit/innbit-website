@@ -1,0 +1,17 @@
+# innbit
+
+> innbit is the GDPR-compliant cloud platform for equipment and operations management in dental and medical practices - manage equipment, keep disposal/compliance documentation complete, and run day-to-day operations digitally.
+
+This is a locally-run investigation draft of the innbit marketing website. Routes use combined country+language locales (de-at, de-de, en-at, en-de); links below use "en-at" as one representative locale - replace that segment with any of the other three for the same content in a different language/country.
+
+## Home & Value Props
+- [Home](https://innbit-draft.innbit.dev/en-at/): innbit's value proposition: equipment management, compliance & disposal documentation, multi-practice/multi-user support, and a GDPR-compliant cloud platform for dental and medical practices.
+
+## Disposal
+- [Disposal & Entsorgungsbestätigung](https://innbit-draft.innbit.dev/en-at/disposal/): Country-specific disposal process for practice equipment and waste (Austria and Germany supported, France coming soon), including the shipping label/provider, accompanying document, and the Entsorgungsbestätigung (disposal confirmation) issued once processing is complete.
+
+## Pricing
+- [Pricing](https://innbit-draft.innbit.dev/en-at/pricing/): innbit's pricing tiers: Lite (free, 1 user, disposal only), Compact (EUR 49/month, up to 2 users), Standard (EUR 69/month, up to 5 users), Extended (EUR 99/month, up to 10 users) - all excluding VAT, with enterprise/custom pricing available on request.
+
+## Optional
+- [Sitemap](https://innbit-draft.innbit.dev/sitemap.xml): Machine-readable list of every generated page across all four locales.

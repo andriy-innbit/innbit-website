@@ -1,0 +1,308 @@
+{
+  "metadata": {
+    "siteName": "innbit",
+    "tagline": "The GDPR-compliant cloud platform for equipment and operations management in dental and medical practices."
+  },
+  "nav": {
+    "home": "Home",
+    "disposal": "Disposal",
+    "pricing": "Pricing",
+    "languageSwitcher": "Language"
+  },
+  "footer": {
+    "navAriaLabel": "Legal",
+    "contactHeading": "Contact",
+    "socialHeading": "Follow us",
+    "legalHeading": "Legal",
+    "copyright": "© {year} innbit GmbH",
+    "social": {
+      "linkedin": "innbit on LinkedIn",
+      "instagram": "innbit on Instagram",
+      "youtube": "innbit on YouTube"
+    },
+    "links": {
+      "imprint": "Imprint",
+      "terms": "Terms & Conditions",
+      "privacy": "Data Protection",
+      "cookies": "Cookies"
+    }
+  },
+  "disposal": {
+    "title": "Disposal & Entsorgungsbestätigung",
+    "labelProvider": "Shipping label",
+    "document": "Accompanying document",
+    "stepsTitle": "How it works",
+    "notAvailableTitle": "Not available yet",
+    "confirmationNote": "Once processing is complete, innbit issues an Entsorgungsbestätigung (disposal confirmation) for your records."
+  },
+  "home": {
+    "heroA": {
+      "eyebrow": "innbit",
+      "title": "Equipment, compliance and operations in one place.",
+      "subtitle": "The GDPR-compliant cloud platform for dental and medical practices - manage equipment, disposal documentation, and day-to-day operations in a single app.",
+      "cta": "Register now"
+    },
+    "heroB": {
+      "eyebrow": "innbit",
+      "title": "Equipment, compliance and operations in one place.",
+      "subtitle": "The GDPR-compliant platform for equipment, disposal and day-to-day practice operations.",
+      "primaryCta": "Start free trial"
+    }
+  },
+  "common": {
+    "skipToContent": "Skip to content",
+    "readMore": "Read more",
+    "download": "Download",
+    "noResults": "No results found."
+  },
+  "sections": {
+    "valueProps": {
+      "heading": "Everything your practice needs, in one place",
+      "subheading": "innbit brings equipment, compliance and day-to-day operations together in a single, GDPR-compliant platform.",
+      "items": {
+        "equipment": {
+          "title": "Equipment management",
+          "description": "Keep a complete, always up-to-date inventory of every device and piece of equipment in your practice, with service history and maintenance reminders."
+        },
+        "compliance": {
+          "title": "Compliance & disposal documentation",
+          "description": "Generate and store Entsorgungsbestätigungen and other compliance documents automatically, so you're always audit-ready."
+        },
+        "multiPractice": {
+          "title": "Multi-practice & multi-user support",
+          "description": "Manage several locations and team members from one account, with the right access for every role."
+        },
+        "cloud": {
+          "title": "GDPR-compliant cloud platform",
+          "description": "All your data is hosted securely in the EU and handled in line with GDPR - no local installs, no extra IT burden."
+        }
+      }
+    },
+    "appShowcase": {
+      "heading": "See innbit in action",
+      "subheading": "A quick look at the real platform: the practice dashboard, a device's detail view, and the full device list.",
+      "prev": "Previous screenshot",
+      "next": "Next screenshot",
+      "goTo": "Go to screenshot {index}",
+      "slides": {
+        "dashboard": {
+          "alt": "innbit dashboard showing open, overdue and completed tasks and maintenance",
+          "caption": "Dashboard: open, overdue and completed tasks and maintenance at a glance."
+        },
+        "deviceDetail": {
+          "alt": "innbit device detail view with service history and documents",
+          "caption": "Device detail: service history, documents and maintenance for a single device."
+        },
+        "deviceList": {
+          "alt": "innbit device list showing every piece of equipment in a practice",
+          "caption": "Device list: every piece of equipment in the practice, always up to date."
+        }
+      }
+    },
+    "disposalExplainer": {
+      "heading": "Disposal, documented automatically",
+      "body": "Dental and medical practices regularly need to dispose of equipment and waste, and prove that it happened correctly. innbit handles this for you: request a shipping label directly from your account, send off the item, and innbit issues an Entsorgungsbestätigung - a disposal confirmation - for your records once processing is complete.",
+      "countryNote": "The exact shipping provider and paperwork differ slightly from country to country.",
+      "cta": "See the full disposal process",
+      "miniSteps": {
+        "requestLabel": "Request a shipping label directly from your innbit account.",
+        "sendItem": "Pack the item and send it off with the label.",
+        "getConfirmation": "Receive the Entsorgungsbestätigung once processing is complete."
+      }
+    }
+  },
+  "pricing": {
+    "heading": "Simple, transparent pricing",
+    "subheading": "Choose the plan that fits your practice - upgrade or downgrade any time. All prices are excluding VAT.",
+    "perMonth": "/ month",
+    "excludingVat": "excl. VAT",
+    "usersLabel": "users",
+    "disposalOnlyBadge": "Disposal only",
+    "enterpriseNote": "Need more users or a custom setup? Enterprise and custom pricing are available on request.",
+    "contactCta": "Contact us",
+    "tiers": {
+      "lite": {
+        "name": "Lite",
+        "price": "Free",
+        "users": "1 user",
+        "description": "Get started with the essentials for a single user, at no cost.",
+        "cta": "Start free trial"
+      },
+      "compact": {
+        "name": "Compact",
+        "price": "€49",
+        "users": "Up to 2 users",
+        "description": "For small practices that need equipment and compliance management for a small team.",
+        "cta": "Start free trial"
+      },
+      "standard": {
+        "name": "Standard",
+        "price": "€69",
+        "users": "Up to 5 users",
+        "description": "For growing practices that need more room for their team.",
+        "cta": "Start free trial"
+      },
+      "extended": {
+        "name": "Extended",
+        "price": "€99",
+        "users": "Up to 10 users",
+        "description": "For larger practices with a bigger team and more equipment to manage.",
+        "cta": "Start free trial"
+      }
+    }
+  },
+  "legal": {
+    "imprint": {
+      "title": "Imprint",
+      "intro": "Information published under Austrian e-commerce and media law (§5 ECG / §25 MedienG).",
+      "sections": [
+        {
+          "heading": "Company",
+          "paragraphs": [
+            "innbit GmbH",
+            "Amraser Straße 85, 6020 Innsbruck, Austria",
+            "T +43 512 205420444",
+            "office@innbit.io"
+          ]
+        },
+        {
+          "heading": "Register & management",
+          "paragraphs": [
+            "Commercial register no.: FN 141902f, Regional Court Innsbruck",
+            "Managing Director: Lukas Pregenzer",
+            "UID: ATU39968308"
+          ]
+        },
+        {
+          "heading": "Bank details",
+          "paragraphs": [
+            "Bank für Tirol und Vorarlberg",
+            "IBAN: AT95 1600 0001 0011 3503",
+            "BIC: BTVAAT22"
+          ]
+        }
+      ]
+    },
+    "terms": {
+      "title": "Terms of Use",
+      "intro": "innbit's published terms of use, carried over from the live innbit.io site.",
+      "note": "These terms still reflect innbit's original hardware-delivery business (quotations, retention of title, spare-parts warranty) rather than today's subscription software - kept verbatim here for continuity, and flagged for legal review and a SaaS-specific rewrite before any real launch.",
+      "sections": [
+        {
+          "heading": "General",
+          "paragraphs": [
+            "innbit delivers exclusively on the basis of the present terms and conditions, insofar as contractual partners have not struck a deviating agreement in writing."
+          ]
+        },
+        {
+          "heading": "Validity of quotations",
+          "paragraphs": [
+            "innbit is bound to its quotations for one month from the date of issue."
+          ]
+        },
+        {
+          "heading": "Price fixing and discounts",
+          "paragraphs": [
+            "All quoted prices are understood excluding value-added tax. The prices are understood freight forward per delivery, ex factory Innsbruck (EXW, ex works according to Incoterms 2020), packaged, unsecured and duty unpaid. The minimum order value is € 150,00. Exceptions apply to orders with deliveries to the end customer (consumer) and orders based on guarantee services. There is no right of withdrawal for orders. Should innbit consent to the return of goods for which there is no legal claim, on a case-by-case basis, the value of the goods will be credited to the buyer for subsequent purchases, minus a processing fee of 5% of the purchase price paid (at least € 10,00). The credit value expires after two years."
+          ]
+        },
+        {
+          "heading": "Payment term",
+          "paragraphs": [
+            "Invoices are payable according to agreed conditions. innbit reserves the right to only deliver against payment in advance or by cash on delivery. For orders cancelled less than two weeks before the confirmed shipment date, a fee of 20% of the net order total is charged."
+          ]
+        },
+        {
+          "heading": "Retention of title",
+          "paragraphs": [
+            "All delivered products remain the property of innbit until payment is made in full (retention of title). A sale of goods before payment in full is not permitted; should a sale take place regardless, the customer's claim for payment towards its own customer takes the place of the delivered product (extended retention of title). The retention of title persists for all delivered goods as long as innbit has an open claim, regardless of whether it originates from earlier or later deliveries."
+          ]
+        },
+        {
+          "heading": "Guarantee and warranty",
+          "paragraphs": [
+            "innbit extends a warranty of 12 months for specific products (duration depends on the product, per the applicable price list). The guarantee comprises all material faults that more than negligibly influence the function of the device. Excluded are damages from incorrect or improper handling and normal wear, and the replacement of batteries or fragile parts such as glass, plastic, hoses, filters or membranes. Working and travel time are not covered. The guarantee period begins with commissioning, provided installation was reported to innbit; installation and return of installation proof must be completed within 12 months of the date of sale.",
+            "Warranty claims expire if, among other circumstances:"
+          ],
+          "bullets": [
+            "Improper installation, operation, maintenance or transport of the device, or the original innbit packaging was not used for return shipping.",
+            "Installation and return of installation proof were not completed within 6 months.",
+            "The installation proof was not delivered to innbit.",
+            "Non-original innbit parts were installed or used.",
+            "The device was installed by personnel neither trained nor authorized by innbit (for B2B customers).",
+            "Repairs were carried out by an unauthorised repair shop.",
+            "Damage occurred through improper handling or unapproved cleaning/disinfecting material, or in breach of the operating instructions.",
+            "The prescribed maintenance intervals (11-12 / 23-24 / 35-36 months, depending on product type) were not observed.",
+            "Entries are missing in the Equipment Logbook for installation and prescribed service by innbit-trained technicians (for B2B customers).",
+            "Reasonable immediate measures to limit further damage were omitted once a fault occurred.",
+            "Devices or components were sent to innbit without proper accompanying paperwork, in particular a fault description or purchase invoice.",
+            "No visual evidence (photos, video) of the item, its installation and its ambient conditions was provided."
+          ]
+        },
+        {
+          "heading": "Warranty claim handling",
+          "paragraphs": [
+            "innbit may require the documentation supplied with the device to review maintenance intervals before accepting a warranty claim. In case of a fault, the equipment must be opened by an authorised technician, who removes the relevant component and sends it to innbit, cleaned and unopened, at the customer's expense. innbit then determines whether a warranty case exists and, where cost-effective, repairs the device or component; the customer is charged for repair work but not for parts covered by warranty.",
+            "innbit undertakes to ensure the availability of spare parts for the products concerned for three years after discontinuation of serial production."
+          ]
+        },
+        {
+          "heading": "Jurisdiction and applicable law",
+          "paragraphs": [
+            "The Innsbruck District Court applies exclusively as the agreed court of jurisdiction.",
+            "The processing of deliveries and services takes place exclusively on the basis of Austrian law, which also applies, by agreement, to supplies and services outside Austria."
+          ]
+        }
+      ]
+    },
+    "privacy": {
+      "title": "Data Protection",
+      "intro": "The live innbit.io data-protection page is currently unpublished (title only, no content). The summary below documents the GDPR-relevant facts already established elsewhere on the site, as a stand-in until a full privacy policy is published.",
+      "sections": [
+        {
+          "heading": "Data controller",
+          "paragraphs": ["innbit GmbH, Amraser Straße 85, 6020 Innsbruck, Austria - office@innbit.io."]
+        },
+        {
+          "heading": "Hosting & data location",
+          "paragraphs": ["innbit is built to be GDPR-compliant: all data is hosted on servers located within the European Union."]
+        },
+        {
+          "heading": "Access control",
+          "paragraphs": [
+            "Access to practice data is role-based - every user only sees the equipment, tasks and documents assigned to their role.",
+            "No patient data is processed by the platform; it manages equipment, tasks and compliance documentation only."
+          ]
+        },
+        {
+          "heading": "Data processing agreement",
+          "paragraphs": ["A data processing agreement (Auftragsverarbeitungsvertrag) is available for practices on request."]
+        },
+        {
+          "heading": "Contact",
+          "paragraphs": ["Questions about data protection can be sent to office@innbit.io."]
+        }
+      ]
+    },
+    "cookies": {
+      "title": "Cookies",
+      "intro": "innbit uses a small number of cookies to run the site and, only with your consent, to understand how it is used.",
+      "sections": [
+        {
+          "heading": "Necessary cookies",
+          "paragraphs": ["Necessary cookies - your cookie-consent choice and your language preference - are always active; the site cannot work without them."]
+        },
+        {
+          "heading": "Analytics cookies",
+          "paragraphs": ["Analytics cookies (via Google Tag Manager) are only loaded after you accept them in the cookie banner below, and can be withdrawn at any time."]
+        },
+        {
+          "heading": "No advertising cookies",
+          "paragraphs": ["innbit does not use advertising or cross-site tracking cookies."]
+        }
+      ],
+      "manageCta": "Manage cookie settings",
+      "manageNote": "Reopens the cookie banner so you can change your choice at any time."
+    }
+  }
+}

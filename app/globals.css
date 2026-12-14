@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #1a1a1a;
+
+  /*
+   * Brand palette, revised after design feedback that the original
+   * innbit-webapp blue (oklch(0.55 0.18 240), a flat, saturated "medical"
+   * blue) read as garish on a marketing site. This palette keeps the same
+   * hue family (blue/teal/amber, still unmistakably innbit) but deepens
+   * and desaturates it into a calmer, more premium navy, pairs it with a
+   * muted teal secondary and a softened amber accent, and adds a near-
+   * black "ink" tone for dark sections (footer, dark CTAs) instead of
+   * reusing the bright primary blue as a background there.
+   */
+  --color-innbit-primary: oklch(0.42 0.13 241);
+  --color-innbit-primary-dark: oklch(0.3 0.12 241);
+  --color-innbit-secondary: oklch(0.5 0.11 165);
+  --color-innbit-accent: oklch(0.74 0.15 75);
+  --color-innbit-ink: oklch(0.22 0.02 250);
+  --color-innbit-ink-light: oklch(0.3 0.03 250);
+  --color-innbit-text: #4b5160;
+  --color-innbit-surface: #f6f7fb;
+  --color-innbit-border: #e2e4ec;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-brand-primary: var(--color-innbit-primary);
+  --color-brand-primary-dark: var(--color-innbit-primary-dark);
+  --color-brand-secondary: var(--color-innbit-secondary);
+  --color-brand-accent: var(--color-innbit-accent);
+  --color-brand-ink: var(--color-innbit-ink);
+  --color-brand-ink-light: var(--color-innbit-ink-light);
+  --color-brand-text: var(--color-innbit-text);
+  --color-brand-surface: var(--color-innbit-surface);
+  --color-brand-border: var(--color-innbit-border);
+  --font-sans: var(--font-brand-sans);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+}
